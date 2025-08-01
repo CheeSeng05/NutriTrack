@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NutriTrack</string>
+    <string name="title_activity_login">Login</string>
+    <string name="title_activity_questionnaire">Questionnaire</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_home">HomeActivity</string>
+    <string name="title_activity_welcome">WelcomeActivity</string>
+    <string name="title_activity_questionnaire1">QuestionnaireActivity1</string>
+</resources>
