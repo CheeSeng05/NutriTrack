@@ -20,7 +20,7 @@ import kotlinx.coroutines.withContext
 import androidx.core.content.edit
 
 // The API key in local.properties will be deleted when I create the zip file,
-// apiKey=AIzaSyB0m8WGsajQW4M6nAUlChYUKZz3o40V3Fg
+// apiKey=Use Your Own Gemini API Key
 // the key above can be pasted into local.properties to properly run the app
 
 class MainActivity : ComponentActivity() {
